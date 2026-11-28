@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cómo uso mi aplicación · Propuesta para el Club Selecto</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230d1c38%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2220%22%20r%3D%228%22%20fill%3D%22%23b08d3c%22/%3E%3Cpath%20d%3D%22M24%2046c1-9%204-14%208-17%204%203%207%208%208%2017z%22%20fill%3D%22%23b08d3c%22/%3E%3Crect%20x%3D%2218%22%20y%3D%2246%22%20width%3D%2228%22%20height%3D%226%22%20rx%3D%222%22%20fill%3D%22%23b08d3c%22/%3E%3C/svg%3E">
+<style>
+  :root { --bg: #f8f5ee; --surface: #ffffff; --fg: #0d1c38; --muted: #56607a; --line: #e2dbcc; --accent: #b08d3c; --accent-ink: #0d1c38;
+          --display: Georgia, "Times New Roman", serif; --body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1c38; --surface: #15284a; --fg: #f3eee3; --muted: #a7b1c6; --line: #2a3d60; --accent: #c9a24a; --accent-ink: #0d1c38; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 var(--body); }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 16px 40px; }
+  .rotulo { display: inline-block; font-size: 12px; letter-spacing: .04em; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
+  h1 { font: 600 28px/1.2 var(--display); margin: 14px 0 6px; }
+  .nota { color: var(--muted); margin: 0 0 16px; }
+  video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #111; border-radius: 12px; border: 1px solid var(--line); }
+  .acciones { margin-top: 20px; }
+  .btn { display: inline-block; text-decoration: none; font-weight: 600; padding: 12px 18px; border-radius: 10px; background: var(--accent); color: var(--accent-ink); }
+  .btn:focus-visible { outline: 3px solid var(--fg); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <span class="rotulo">Propuesta de Jorge · no es una herramienta oficial del Club</span>
+  <h1>Cómo uso mi aplicación</h1>
+  <p class="nota">Dura menos de dos minutos y va sin sonido: lo que cuento sale escrito en el vídeo.</p>
+  <video controls playsinline preload="metadata" poster="video-portada.jpg" width="1920" height="1080">
+    <source src="video.mp4" type="video/mp4">
+  </video>
+  <div class="acciones"><a class="btn" href="./">Probarla con tus partidas</a></div>
+</main>
+</body>
+</html>
